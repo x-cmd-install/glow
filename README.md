@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 28,242 · **Forks**: 831 · **Open issues**: 409 · **Contributors**: 53
+- **Stars**: 28,255 · **Forks**: 831 · **Open issues**: 409 · **Contributors**: 53
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 9 | 0 | 4 | 0 |
-| last60d | 2026-09-30 | 0 | 1 | 29 | 1 | 13 | 0 |
-| 90d | 2026-08-31 | 0 | 3 | 38 | 1 | 18 | 0 |
-| last180d | 2026-06-02 | 1 | 10 | 55 | 4 | 34 | 0 |
-| 360d | 2025-12-04 | 2 | 14 | 87 | 11 | 58 | 0 |
-| last720d | 2024-12-09 | 4 | 92 | 98 | 31 | 109 | 110 |
+| 30d | 2026-10-31 | 0 | 0 | 9 | 0 | 4 | 0 |
+| last60d | 2026-10-01 | 0 | 1 | 27 | 1 | 12 | 0 |
+| 90d | 2026-09-01 | 0 | 1 | 37 | 1 | 18 | 2 |
+| last180d | 2026-06-03 | 1 | 10 | 55 | 4 | 33 | 10 |
+| 360d | 2025-12-05 | 2 | 14 | 87 | 11 | 58 | 14 |
+| last720d | 2024-12-10 | 4 | 92 | 98 | 31 | 109 | 110 |
 
 ## Release assets
 
@@ -133,4 +133,4 @@ Install metadata for glow lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:20:51Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:09:14Z._
