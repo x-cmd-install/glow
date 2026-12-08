@@ -29,8 +29,8 @@ x install glow
 
 评分最低的几项:
 
-- **Code-Review** (4/10) — Found 8/18 approved changesets -- score normalized to 4
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (4/10) — Found 8/18 approved changesets -- score normalized to 4
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -46,22 +46,22 @@ x install glow
 
 ## 流行度
 
-- **Star**: 28,375 · **Fork**: 847 · **开放 issue**: 415 · **贡献者**: 53
+- **Star**: 28,427 · **Fork**: 854 · **开放 issue**: 417 · **贡献者**: 53
 
 ## 累计统计
 
-- **发布数**: 25 · **已合并 PR**: 277 · **开放 PR**: 104 · **已关闭 issue**: 234 · **开放 issue**: 181 · **提交数**: 879
+- **发布数**: 25 · **已合并 PR**: 277 · **开放 PR**: 108 · **已关闭 issue**: 234 · **开放 issue**: 183 · **提交数**: 879
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 0 | 15 | 0 | 8 | 0 |
-| last60d | 2026-10-07 | 1 | 0 | 31 | 1 | 17 | 0 |
-| 90d | 2026-09-07 | 1 | 1 | 44 | 1 | 24 | 0 |
-| last180d | 2026-06-09 | 2 | 12 | 58 | 4 | 39 | 0 |
-| 360d | 2025-12-11 | 3 | 15 | 91 | 11 | 64 | 0 |
-| last720d | 2024-12-16 | 5 | 94 | 103 | 31 | 115 | 113 |
+| 30d | 2026-11-08 | 1 | 0 | 18 | 0 | 10 | 2 |
+| last60d | 2026-10-09 | 1 | 0 | 35 | 0 | 18 | 2 |
+| 90d | 2026-09-09 | 1 | 1 | 47 | 1 | 26 | 4 |
+| last180d | 2026-06-11 | 2 | 12 | 62 | 4 | 41 | 12 |
+| 360d | 2025-12-13 | 3 | 15 | 95 | 11 | 66 | 15 |
+| last720d | 2024-12-18 | 5 | 94 | 107 | 31 | 117 | 112 |
 
 ## Release 资产
 
@@ -135,4 +135,4 @@ glow 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T08:58:13Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T11:25:16Z._
