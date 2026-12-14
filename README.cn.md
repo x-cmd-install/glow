@@ -25,13 +25,13 @@ x install glow
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.3 / 10**
+总评分: **5.2 / 10**
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (4/10) — Found 8/18 approved changesets -- score normalized to 4
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Maintained** (4/10) — 5 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 4
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## 源代码
 
@@ -46,22 +46,22 @@ x install glow
 
 ## 流行度
 
-- **Star**: 28,487 · **Fork**: 860 · **开放 issue**: 419 · **贡献者**: 53
+- **Star**: 28,501 · **Fork**: 862 · **开放 issue**: 420 · **贡献者**: 53
 
 ## 累计统计
 
-- **发布数**: 25 · **已合并 PR**: 277 · **开放 PR**: 111 · **已关闭 issue**: 234 · **开放 issue**: 185 · **提交数**: 879
+- **发布数**: 25 · **已合并 PR**: 277 · **开放 PR**: 112 · **已关闭 issue**: 234 · **开放 issue**: 186 · **提交数**: 879
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 0 | 22 | 0 | 12 | 2 |
-| last60d | 2026-10-14 | 1 | 0 | 33 | 0 | 17 | 2 |
-| 90d | 2026-09-14 | 1 | 1 | 50 | 1 | 26 | 4 |
-| last180d | 2026-06-16 | 2 | 12 | 64 | 4 | 42 | 12 |
-| 360d | 2025-12-18 | 3 | 14 | 97 | 11 | 67 | 15 |
-| last720d | 2024-12-23 | 5 | 93 | 109 | 31 | 116 | 111 |
+| 30d | 2026-11-14 | 1 | 0 | 23 | 0 | 13 | 2 |
+| last60d | 2026-10-15 | 1 | 0 | 33 | 0 | 18 | 2 |
+| 90d | 2026-09-15 | 1 | 1 | 51 | 1 | 27 | 4 |
+| last180d | 2026-06-17 | 2 | 12 | 65 | 4 | 43 | 12 |
+| 360d | 2025-12-19 | 3 | 14 | 98 | 10 | 68 | 15 |
+| last720d | 2024-12-24 | 5 | 93 | 110 | 31 | 117 | 111 |
 
 ## Release 资产
 
@@ -135,4 +135,4 @@ glow 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T14:01:41Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T14:56:35Z._
