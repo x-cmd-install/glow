@@ -46,7 +46,7 @@ x install glow
 
 ## 流行度
 
-- **Star**: 28,467 · **Fork**: 866 · **开放 issue**: 423 · **贡献者**: 53
+- **Star**: 28,482 · **Fork**: 867 · **开放 issue**: 423 · **贡献者**: 53
 
 ## 累计统计
 
@@ -56,12 +56,12 @@ x install glow
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 0 | 26 | 0 | 15 | 2 |
-| last60d | 2026-10-21 | 1 | 0 | 34 | 0 | 20 | 2 |
-| 90d | 2026-09-21 | 1 | 1 | 51 | 1 | 28 | 4 |
-| last180d | 2026-06-23 | 2 | 12 | 68 | 4 | 44 | 12 |
-| 360d | 2025-12-25 | 3 | 14 | 100 | 10 | 69 | 15 |
-| last720d | 2024-12-30 | 5 | 93 | 113 | 31 | 120 | 111 |
+| 30d | 2026-11-21 | 1 | 0 | 26 | 0 | 15 | 2 |
+| last60d | 2026-10-22 | 1 | 0 | 34 | 0 | 20 | 2 |
+| 90d | 2026-09-22 | 1 | 1 | 50 | 1 | 28 | 3 |
+| last180d | 2026-06-24 | 2 | 12 | 68 | 4 | 43 | 12 |
+| 360d | 2025-12-26 | 3 | 14 | 100 | 10 | 69 | 15 |
+| last720d | 2024-12-31 | 5 | 93 | 113 | 31 | 120 | 111 |
 
 ## Release 资产
 
@@ -126,6 +126,24 @@ x install glow
 | [glow_3.1.0_x86.apk](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_x86.apk) | 7.6 MiB | `other` |
 | [glow_3.1.0_x86_64.apk](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_x86_64.apk) | 7.9 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/glow) 上共有 **93** 个发行版报告此项目。**27** 个 ✅ 已是最新上游版本，**53** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `3.0.0` | ⚠️ outdated |
+| Debian 14 | `2.1.2` | ⚠️ outdated |
+| Debian 13 | `2.0.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.1.1` | ⚠️ outdated |
+| Arch | `3.1.0` | ✅ latest |
+| Homebrew | `3.1.0` | ✅ latest |
+| Fedora rawhide | `3.0.0` | ⚠️ outdated |
+| Nix unstable | `3.1.0` | ✅ latest |
+| Void | `3.1.0` | ✅ latest |
+| Alpine edge | `3.0.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `3.1.0` | ✅ latest |
+
 ## 改进这些数据
 
 glow 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `glow` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -135,4 +153,4 @@ glow 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:51:26Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T06:22:28Z._
