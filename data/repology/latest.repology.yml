@@ -1,62 +1,21 @@
-- repo: parrot
-  subrepo: parrot/main
+- repo: nix_stable_25_11
   srcname: glow
-  binnames:
-    - glow
   visiblename: glow
-  version: 2.0.0
-  origversion: 2.0.0-1
+  version: 2.1.1
+  origversion: null
   status: outdated
+  summary: Render markdown on the CLI, with pizzazz
   maintainers:
-    - team+pkg-go@tracker.debian.org
-    - otto@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
+    - brightone@protonmail.com
+  licenses:
+    - MIT
+- repo: aerynos
   srcname: glow
-  binnames:
-    - glow
   visiblename: glow
-  version: 2.0.0
-  origversion: 2.0.0-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - otto@debian.org
-  categories:
-    - misc
-- repo: chimera
-  subrepo: user
-  srcname: glow
-  binname: glow
-  visiblename: glow
-  version: 3.0.0
-  origversion: 3.0.0-r1
-  status: outdated
+  version: 3.1.0
+  origversion: null
+  status: newest
   summary: Render markdown on the CLI
-  licenses:
-    - MIT
-- repo: chimera
-  subrepo: user
-  srcname: glow
-  binname: glow-bashcomp
-  visiblename: glow-bashcomp
-  version: 3.0.0
-  origversion: 3.0.0-r1
-  status: outdated
-  summary: Render markdown on the CLI (bash completions)
-  licenses:
-    - MIT
-- repo: chimera
-  subrepo: user
-  srcname: glow
-  binname: glow-doc
-  visiblename: glow-doc
-  version: 3.0.0
-  origversion: 3.0.0-r1
-  status: outdated
-  summary: Render markdown on the CLI (documentation)
   licenses:
     - MIT
 - repo: alpine_edge
@@ -70,26 +29,6 @@
   summary: Markdown renderer on the CLI, with pizzazz
   maintainers:
     - folliekazetani@protonmail.com
-  licenses:
-    - MIT
-- repo: chimera
-  subrepo: user
-  srcname: glow
-  binname: glow-fishcomp
-  visiblename: glow-fishcomp
-  version: 3.0.0
-  origversion: 3.0.0-r1
-  status: outdated
-  summary: Render markdown on the CLI (fish completions)
-  licenses:
-    - MIT
-- repo: aerynos
-  srcname: glow
-  visiblename: glow
-  version: 3.1.0
-  origversion: null
-  status: newest
-  summary: Render markdown on the CLI
   licenses:
     - MIT
 - repo: alpine_edge
@@ -214,6 +153,50 @@
 - repo: chimera
   subrepo: user
   srcname: glow
+  binname: glow
+  visiblename: glow
+  version: 3.0.0
+  origversion: 3.0.0-r1
+  status: outdated
+  summary: Render markdown on the CLI
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: user
+  srcname: glow
+  binname: glow-bashcomp
+  visiblename: glow-bashcomp
+  version: 3.0.0
+  origversion: 3.0.0-r1
+  status: outdated
+  summary: Render markdown on the CLI (bash completions)
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: user
+  srcname: glow
+  binname: glow-doc
+  visiblename: glow-doc
+  version: 3.0.0
+  origversion: 3.0.0-r1
+  status: outdated
+  summary: Render markdown on the CLI (documentation)
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: user
+  srcname: glow
+  binname: glow-fishcomp
+  visiblename: glow-fishcomp
+  version: 3.0.0
+  origversion: 3.0.0-r1
+  status: outdated
+  summary: Render markdown on the CLI (fish completions)
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: user
+  srcname: glow
   binname: glow-man
   visiblename: glow-man
   version: 3.0.0
@@ -269,6 +252,16 @@
   summary: Markdown renderer for the CLI
   maintainers:
     - tbier@posteo.de
+- repo: slackbuilds
+  srcname: office/glow
+  visiblename: office/glow
+  version: 3.1.0
+  origversion: null
+  status: newest
+  maintainers:
+    - vijaymarcel@outlook.com
+  categories:
+    - office
 - repo: debian_13
   subrepo: trixie/main
   srcname: glow
@@ -416,20 +409,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: release
-  srcname: glow
-  binnames:
-    - glow
-  visiblename: glow
-  version: 2.1.1
-  origversion: 2.1.1-6.fc43
-  status: legacy
-  summary: Terminal based markdown reader
-  licenses:
-    - Apache-2.0 AND BSD-3-Clause AND MIT AND OFL-1.1
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: updates
   srcname: glow
   binnames:
@@ -438,6 +417,20 @@
   version: 2.1.2
   origversion: 2.1.2-1.fc43
   status: outdated
+  summary: Terminal based markdown reader
+  licenses:
+    - Apache-2.0 AND BSD-3-Clause AND MIT AND OFL-1.1
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: release
+  srcname: glow
+  binnames:
+    - glow
+  visiblename: glow
+  version: 2.1.1
+  origversion: 2.1.1-6.fc43
+  status: legacy
   summary: Terminal based markdown reader
   licenses:
     - Apache-2.0 AND BSD-3-Clause AND MIT AND OFL-1.1
@@ -511,14 +504,6 @@
     - dutra@freebsd.org
   categories:
     - sysutils
-- repo: pacstall
-  srcname: glow-deb
-  binname: glow-deb
-  visiblename: glow-deb
-  version: 2.1.2
-  origversion: 2.1.2-1
-  status: outdated
-  summary: Render markdown on the CLI, with pizzazz!
 - repo: gentoo_ovl_guru
   srcname: app-misc/glow
   visiblename: app-misc/glow
@@ -671,9 +656,9 @@
   srcname: glow
   binname: glow
   visiblename: glow
-  version: 3.0.0
-  origversion: 3.0.0-2
-  status: outdated
+  version: 3.1.0
+  origversion: 3.1.0-1
+  status: newest
   summary: Command-line markdown renderer
   licenses:
     - MIT
@@ -735,27 +720,6 @@
     - penguwin@penguwin.eu
   licenses:
     - MIT
-- repo: nix_stable_25_11
-  srcname: glow
-  visiblename: glow
-  version: 2.1.1
-  origversion: null
-  status: outdated
-  summary: Render markdown on the CLI, with pizzazz
-  maintainers:
-    - brightone@protonmail.com
-  licenses:
-    - MIT
-- repo: slackbuilds
-  srcname: office/glow
-  visiblename: office/glow
-  version: 3.0.0
-  origversion: null
-  status: outdated
-  maintainers:
-    - vijaymarcel@outlook.com
-  categories:
-    - office
 - repo: nix_stable_26_05
   srcname: glow
   visiblename: glow
@@ -781,9 +745,9 @@
 - repo: nix_unstable
   srcname: glow
   visiblename: glow
-  version: 3.0.0
+  version: 3.1.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Render markdown on the CLI, with pizzazz
   maintainers:
     - higherorderlogic@github
@@ -824,14 +788,50 @@
     - glow-debuginfo
     - glow-debugsource
   visiblename: glow
-  version: 3.0.0
-  origversion: 3.0.0-1.1
-  status: outdated
+  version: 3.1.0
+  origversion: 3.1.0-1.1
+  status: newest
   summary: Render markdown on the CLI
   licenses:
     - MIT
   categories:
     - Unspecified
+- repo: pacstall
+  srcname: glow-deb
+  binname: glow-deb
+  visiblename: glow-deb
+  version: 2.1.2
+  origversion: 2.1.2-1
+  status: outdated
+  summary: Render markdown on the CLI, with pizzazz!
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: glow
+  binnames:
+    - glow
+  visiblename: glow
+  version: 2.0.0
+  origversion: 2.0.0-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - otto@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot/main
+  srcname: glow
+  binnames:
+    - glow
+  visiblename: glow
+  version: 2.0.0
+  origversion: 2.0.0-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - otto@debian.org
+  categories:
+    - misc
 - repo: pkgsrc_2026_2
   srcname: textproc/glow
   binname: glow
@@ -849,7 +849,7 @@
   binname: glow
   visiblename: textproc/glow
   version: 2.1.2
-  origversion: 2.1.2nb9
+  origversion: 2.1.2nb10
   status: outdated
   summary: Render markdown on the CLI
   maintainers:
@@ -920,13 +920,27 @@
   status: newest
   licenses:
     - MIT
+- repo: slitaz_x86_64
+  srcname: glow
+  binname: glow
+  visiblename: glow
+  version: 3.1.0
+  origversion: null
+  status: newest
+  summary: Render markdown on the CLI.
+  maintainers:
+    - paul@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - utilities
 - repo: solus
   srcname: glow
   binname: glow
   visiblename: glow
-  version: 3.0.0
+  version: 3.1.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Glow is a terminal based markdown reader designed from the ground up to bring out the beauty—and power—of the CLI.
   maintainers:
     - jared@jaredcervantes.com
@@ -938,9 +952,9 @@
   srcname: glow
   binname: glow-dbginfo
   visiblename: glow-dbginfo
-  version: 3.0.0
+  version: 3.1.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Debug symbols for glow
   maintainers:
     - jared@jaredcervantes.com
