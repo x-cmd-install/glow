@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 28,495 · **Forks**: 867 · **Open issues**: 423 · **Contributors**: 53
+- **Stars**: 28,499 · **Forks**: 867 · **Open issues**: 424 · **Contributors**: 53
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 277 · **Open PRs**: 115 · **Closed issues**: 234 · **Open issues**: 189 · **Commits**: 879
+- **Releases**: 25 · **Merged PRs**: 277 · **Open PRs**: 115 · **Closed issues**: 234 · **Open issues**: 190 · **Commits**: 879
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 0 | 25 | 0 | 15 | 2 |
-| last60d | 2026-10-24 | 1 | 0 | 34 | 0 | 20 | 2 |
-| 90d | 2026-09-24 | 1 | 1 | 50 | 1 | 28 | 3 |
-| last180d | 2026-06-26 | 2 | 12 | 66 | 4 | 43 | 12 |
-| 360d | 2025-12-28 | 3 | 14 | 100 | 10 | 69 | 15 |
-| last720d | 2025-01-02 | 5 | 93 | 113 | 30 | 120 | 111 |
+| 30d | 2026-11-24 | 1 | 0 | 25 | 0 | 16 | 2 |
+| last60d | 2026-10-25 | 1 | 0 | 34 | 0 | 21 | 2 |
+| 90d | 2026-09-25 | 1 | 1 | 50 | 1 | 29 | 3 |
+| last180d | 2026-06-27 | 2 | 12 | 66 | 4 | 44 | 12 |
+| 360d | 2025-12-29 | 3 | 14 | 100 | 10 | 70 | 15 |
+| last720d | 2025-01-03 | 5 | 93 | 113 | 30 | 121 | 111 |
 
 ## Release assets
 
@@ -126,24 +126,6 @@ Lowest-scoring checks:
 | [glow_3.1.0_x86.apk](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_x86.apk) | 7.6 MiB | `other` |
 | [glow_3.1.0_x86_64.apk](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_x86_64.apk) | 7.9 MiB | `other` |
 
-## Distribution status
-
-Reported by **93** distros on [repology.org](https://repology.org/project/glow). **28** are ✅ on the latest upstream release, **52** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.0.0` | ⚠️ outdated |
-| Debian 14 | `2.1.2` | ⚠️ outdated |
-| Debian 13 | `2.0.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.1.1` | ⚠️ outdated |
-| Arch | `3.1.0` | ✅ latest |
-| Homebrew | `3.1.0` | ✅ latest |
-| Fedora rawhide | `3.0.0` | ⚠️ outdated |
-| Nix unstable | `3.1.0` | ✅ latest |
-| Void | `3.1.0` | ✅ latest |
-| Alpine edge | `3.0.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.1.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for glow lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `glow` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -153,4 +135,4 @@ Install metadata for glow lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:53:20Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:16:12Z._
