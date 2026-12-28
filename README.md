@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.1.0` (2026-12-01)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-28
 - **Assets in release**: 58
 
 ## Popularity
 
-- **Stars**: 28,527 · **Forks**: 871 · **Open issues**: 425 · **Contributors**: 53
+- **Stars**: 28,537 · **Forks**: 873 · **Open issues**: 426 · **Contributors**: 53
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 277 · **Open PRs**: 119 · **Closed issues**: 234 · **Open issues**: 191 · **Commits**: 879
+- **Releases**: 25 · **Merged PRs**: 279 · **Open PRs**: 121 · **Closed issues**: 234 · **Open issues**: 192 · **Commits**: 881
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 0 | 27 | 0 | 16 | 2 |
-| last60d | 2026-10-28 | 1 | 0 | 36 | 0 | 20 | 2 |
-| 90d | 2026-09-28 | 1 | 1 | 54 | 1 | 30 | 3 |
-| last180d | 2026-06-30 | 2 | 12 | 70 | 4 | 45 | 12 |
-| 360d | 2026-01-01 | 3 | 14 | 104 | 10 | 71 | 15 |
-| last720d | 2025-01-06 | 5 | 93 | 117 | 30 | 122 | 111 |
+| 30d | 2026-11-28 | 1 | 2 | 29 | 0 | 17 | 2 |
+| last60d | 2026-10-29 | 1 | 2 | 38 | 0 | 21 | 4 |
+| 90d | 2026-09-29 | 1 | 3 | 56 | 1 | 31 | 4 |
+| last180d | 2026-07-01 | 2 | 14 | 72 | 4 | 45 | 14 |
+| 360d | 2026-01-02 | 3 | 16 | 106 | 10 | 72 | 17 |
+| last720d | 2025-01-07 | 5 | 95 | 119 | 29 | 123 | 113 |
 
 ## Release assets
 
@@ -135,4 +135,4 @@ Install metadata for glow lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:37:14Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:31:01Z._
