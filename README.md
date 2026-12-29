@@ -14,11 +14,11 @@ x install glow
 
 ## Code insight
 
-Total: **4,933** lines of code across **38** files in the top 5 languages.
+Total: **5,041** lines of code across **39** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 4,912 | 652 | 852 | 35 |
+| Go | 5,020 | 665 | 860 | 36 |
 | Yaml | 18 | 1 | 4 | 1 |
 | Dockerfile | 3 | 0 | 0 | 1 |
 | Markdown | 0 | 132 | 68 | 1 |
@@ -40,91 +40,91 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.1.0` (2026-12-01)
-- **Last commit**: 2026-12-28
+- **Latest**: `v3.1.1` (2026-12-29)
+- **Last commit**: 2026-12-29
 - **Assets in release**: 58
 
 ## Popularity
 
-- **Stars**: 28,537 · **Forks**: 873 · **Open issues**: 426 · **Contributors**: 53
+- **Stars**: 28,542 · **Forks**: 877 · **Open issues**: 426 · **Contributors**: 58
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 279 · **Open PRs**: 121 · **Closed issues**: 234 · **Open issues**: 192 · **Commits**: 881
+- **Releases**: 26 · **Merged PRs**: 287 · **Open PRs**: 118 · **Closed issues**: 239 · **Open issues**: 187 · **Commits**: 889
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 2 | 29 | 0 | 17 | 2 |
-| last60d | 2026-10-29 | 1 | 2 | 38 | 0 | 21 | 4 |
-| 90d | 2026-09-29 | 1 | 3 | 56 | 1 | 31 | 4 |
-| last180d | 2026-07-01 | 2 | 14 | 72 | 4 | 45 | 14 |
-| 360d | 2026-01-02 | 3 | 16 | 106 | 10 | 72 | 17 |
-| last720d | 2025-01-07 | 5 | 95 | 119 | 29 | 123 | 113 |
+| 30d | 2026-11-29 | 2 | 9 | 26 | 4 | 13 | 10 |
+| last60d | 2026-10-30 | 2 | 10 | 34 | 5 | 16 | 12 |
+| 90d | 2026-09-30 | 2 | 11 | 53 | 6 | 25 | 12 |
+| last180d | 2026-07-02 | 3 | 22 | 69 | 9 | 40 | 22 |
+| 360d | 2026-01-03 | 4 | 24 | 103 | 15 | 67 | 25 |
+| last720d | 2025-01-08 | 6 | 103 | 116 | 34 | 118 | 121 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/charmbracelet/glow/releases/download/v3.1.0/checksums.txt) | 5.4 KiB | `other` |
-| [checksums.txt.sigstore.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/checksums.txt.sigstore.json) | 9.9 KiB | `other` |
-| [glow-3.1.0-1.aarch64.rpm](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow-3.1.0-1.aarch64.rpm) | 7.2 MiB | `runtime/rpm/aarch64` |
-| [glow-3.1.0-1.armv7hl.rpm](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow-3.1.0-1.armv7hl.rpm) | 7.5 MiB | `runtime/rpm/armv7hl` |
-| [glow-3.1.0-1.i386.rpm](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow-3.1.0-1.i386.rpm) | 7.6 MiB | `other` |
-| [glow-3.1.0-1.x86_64.rpm](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow-3.1.0-1.x86_64.rpm) | 7.9 MiB | `runtime/rpm/x86_64` |
-| [glow-3.1.0.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow-3.1.0.tar.gz) | 523.5 KiB | `native/unknown` |
-| [glow-3.1.0.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow-3.1.0.tar.gz.sbom.json) | 161.8 KiB | `other` |
-| [glow_3.1.0_aarch64.apk](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_aarch64.apk) | 7.2 MiB | `other` |
-| [glow_3.1.0_amd64.deb](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_amd64.deb) | 7.6 MiB | `runtime/deb/amd64` |
-| [glow_3.1.0_arm64.deb](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_arm64.deb) | 6.9 MiB | `runtime/deb/arm64` |
-| [glow_3.1.0_armhf.deb](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_armhf.deb) | 7.3 MiB | `runtime/deb/armhf` |
-| [glow_3.1.0_armv7.apk](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_armv7.apk) | 7.6 MiB | `other` |
-| [glow_3.1.0_Darwin_arm64.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Darwin_arm64.tar.gz) | 7.2 MiB | `native/darwin/arm64` |
-| [glow_3.1.0_Darwin_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Darwin_arm64.tar.gz.sbom.json) | 108.5 KiB | `native/darwin/arm64` |
-| [glow_3.1.0_Darwin_x86_64.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Darwin_x86_64.tar.gz) | 7.7 MiB | `native/darwin/x64` |
-| [glow_3.1.0_Darwin_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Darwin_x86_64.tar.gz.sbom.json) | 108.8 KiB | `native/darwin/x64` |
-| [glow_3.1.0_Freebsd_arm.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Freebsd_arm.tar.gz) | 7.3 MiB | `native/linux/arm` |
-| [glow_3.1.0_Freebsd_arm.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Freebsd_arm.tar.gz.sbom.json) | 108.3 KiB | `other` |
-| [glow_3.1.0_Freebsd_arm64.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Freebsd_arm64.tar.gz) | 6.9 MiB | `native/linux/arm64` |
-| [glow_3.1.0_Freebsd_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Freebsd_arm64.tar.gz.sbom.json) | 108.8 KiB | `other` |
-| [glow_3.1.0_Freebsd_i386.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Freebsd_i386.tar.gz) | 7.3 MiB | `native/linux/x86` |
-| [glow_3.1.0_Freebsd_i386.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Freebsd_i386.tar.gz.sbom.json) | 108.5 KiB | `other` |
-| [glow_3.1.0_Freebsd_x86_64.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Freebsd_x86_64.tar.gz) | 7.6 MiB | `native/linux/x64` |
-| [glow_3.1.0_Freebsd_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Freebsd_x86_64.tar.gz.sbom.json) | 109.0 KiB | `other` |
-| [glow_3.1.0_i386.deb](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_i386.deb) | 7.3 MiB | `runtime/deb/i386` |
-| [glow_3.1.0_Linux_arm.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Linux_arm.tar.gz) | 7.3 MiB | `native/linux/arm` |
-| [glow_3.1.0_Linux_arm.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Linux_arm.tar.gz.sbom.json) | 107.9 KiB | `native/linux/arm` |
-| [glow_3.1.0_Linux_arm64.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Linux_arm64.tar.gz) | 7.0 MiB | `native/linux/arm64` |
-| [glow_3.1.0_Linux_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Linux_arm64.tar.gz.sbom.json) | 108.3 KiB | `native/linux/arm64` |
-| [glow_3.1.0_Linux_i386.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Linux_i386.tar.gz) | 7.3 MiB | `native/linux/x86` |
-| [glow_3.1.0_Linux_i386.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Linux_i386.tar.gz.sbom.json) | 108.1 KiB | `native/linux/x86` |
-| [glow_3.1.0_Linux_x86_64.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Linux_x86_64.tar.gz) | 7.6 MiB | `native/linux/x64` |
-| [glow_3.1.0_Linux_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Linux_x86_64.tar.gz.sbom.json) | 108.5 KiB | `native/linux/x64` |
-| [glow_3.1.0_Netbsd_arm.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Netbsd_arm.tar.gz) | 7.3 MiB | `native/linux/arm` |
-| [glow_3.1.0_Netbsd_arm.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Netbsd_arm.tar.gz.sbom.json) | 108.1 KiB | `other` |
-| [glow_3.1.0_Netbsd_arm64.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Netbsd_arm64.tar.gz) | 6.9 MiB | `native/linux/arm64` |
-| [glow_3.1.0_Netbsd_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Netbsd_arm64.tar.gz.sbom.json) | 108.5 KiB | `other` |
-| [glow_3.1.0_Netbsd_i386.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Netbsd_i386.tar.gz) | 7.3 MiB | `native/linux/x86` |
-| [glow_3.1.0_Netbsd_i386.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Netbsd_i386.tar.gz.sbom.json) | 108.3 KiB | `other` |
-| [glow_3.1.0_Netbsd_x86_64.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Netbsd_x86_64.tar.gz) | 7.6 MiB | `native/linux/x64` |
-| [glow_3.1.0_Netbsd_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Netbsd_x86_64.tar.gz.sbom.json) | 108.8 KiB | `other` |
-| [glow_3.1.0_Openbsd_arm.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Openbsd_arm.tar.gz) | 7.3 MiB | `native/linux/arm` |
-| [glow_3.1.0_Openbsd_arm.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Openbsd_arm.tar.gz.sbom.json) | 108.3 KiB | `other` |
-| [glow_3.1.0_Openbsd_arm64.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Openbsd_arm64.tar.gz) | 6.9 MiB | `native/linux/arm64` |
-| [glow_3.1.0_Openbsd_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Openbsd_arm64.tar.gz.sbom.json) | 108.8 KiB | `other` |
-| [glow_3.1.0_Openbsd_i386.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Openbsd_i386.tar.gz) | 7.3 MiB | `native/linux/x86` |
-| [glow_3.1.0_Openbsd_i386.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Openbsd_i386.tar.gz.sbom.json) | 108.5 KiB | `other` |
-| [glow_3.1.0_Openbsd_x86_64.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Openbsd_x86_64.tar.gz) | 7.6 MiB | `native/linux/x64` |
-| [glow_3.1.0_Openbsd_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Openbsd_x86_64.tar.gz.sbom.json) | 109.0 KiB | `other` |
-| [glow_3.1.0_Windows_arm64.zip](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Windows_arm64.zip) | 7.0 MiB | `native/win/arm64` |
-| [glow_3.1.0_Windows_arm64.zip.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Windows_arm64.zip.sbom.json) | 110.0 KiB | `native/win/arm64` |
-| [glow_3.1.0_Windows_i386.zip](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Windows_i386.zip) | 7.6 MiB | `native/win/x64` |
-| [glow_3.1.0_Windows_i386.zip.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Windows_i386.zip.sbom.json) | 109.8 KiB | `native/win/x64` |
-| [glow_3.1.0_Windows_x86_64.zip](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Windows_x86_64.zip) | 7.8 MiB | `native/win/x64` |
-| [glow_3.1.0_Windows_x86_64.zip.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_Windows_x86_64.zip.sbom.json) | 110.2 KiB | `native/win/x64` |
-| [glow_3.1.0_x86.apk](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_x86.apk) | 7.6 MiB | `other` |
-| [glow_3.1.0_x86_64.apk](https://github.com/charmbracelet/glow/releases/download/v3.1.0/glow_3.1.0_x86_64.apk) | 7.9 MiB | `other` |
+| [checksums.txt](https://github.com/charmbracelet/glow/releases/download/v3.1.1/checksums.txt) | 5.4 KiB | `other` |
+| [checksums.txt.sigstore.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/checksums.txt.sigstore.json) | 9.7 KiB | `other` |
+| [glow-3.1.1-1.aarch64.rpm](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow-3.1.1-1.aarch64.rpm) | 7.5 MiB | `runtime/rpm/aarch64` |
+| [glow-3.1.1-1.armv7hl.rpm](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow-3.1.1-1.armv7hl.rpm) | 7.9 MiB | `runtime/rpm/armv7hl` |
+| [glow-3.1.1-1.i386.rpm](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow-3.1.1-1.i386.rpm) | 7.9 MiB | `other` |
+| [glow-3.1.1-1.x86_64.rpm](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow-3.1.1-1.x86_64.rpm) | 8.2 MiB | `runtime/rpm/x86_64` |
+| [glow-3.1.1.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow-3.1.1.tar.gz) | 524.5 KiB | `native/unknown` |
+| [glow-3.1.1.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow-3.1.1.tar.gz.sbom.json) | 163.5 KiB | `other` |
+| [glow_3.1.1_aarch64.apk](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_aarch64.apk) | 7.6 MiB | `other` |
+| [glow_3.1.1_amd64.deb](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_amd64.deb) | 8.0 MiB | `runtime/deb/amd64` |
+| [glow_3.1.1_arm64.deb](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_arm64.deb) | 7.3 MiB | `runtime/deb/arm64` |
+| [glow_3.1.1_armhf.deb](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_armhf.deb) | 7.7 MiB | `runtime/deb/armhf` |
+| [glow_3.1.1_armv7.apk](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_armv7.apk) | 8.0 MiB | `other` |
+| [glow_3.1.1_Darwin_arm64.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Darwin_arm64.tar.gz) | 7.6 MiB | `native/darwin/arm64` |
+| [glow_3.1.1_Darwin_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Darwin_arm64.tar.gz.sbom.json) | 108.8 KiB | `native/darwin/arm64` |
+| [glow_3.1.1_Darwin_x86_64.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Darwin_x86_64.tar.gz) | 8.1 MiB | `native/darwin/x64` |
+| [glow_3.1.1_Darwin_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Darwin_x86_64.tar.gz.sbom.json) | 109.1 KiB | `native/darwin/x64` |
+| [glow_3.1.1_Freebsd_arm.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Freebsd_arm.tar.gz) | 7.7 MiB | `native/linux/arm` |
+| [glow_3.1.1_Freebsd_arm.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Freebsd_arm.tar.gz.sbom.json) | 108.6 KiB | `other` |
+| [glow_3.1.1_Freebsd_arm64.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Freebsd_arm64.tar.gz) | 7.3 MiB | `native/linux/arm64` |
+| [glow_3.1.1_Freebsd_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Freebsd_arm64.tar.gz.sbom.json) | 109.1 KiB | `other` |
+| [glow_3.1.1_Freebsd_i386.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Freebsd_i386.tar.gz) | 7.7 MiB | `native/linux/x86` |
+| [glow_3.1.1_Freebsd_i386.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Freebsd_i386.tar.gz.sbom.json) | 108.8 KiB | `other` |
+| [glow_3.1.1_Freebsd_x86_64.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Freebsd_x86_64.tar.gz) | 8.0 MiB | `native/linux/x64` |
+| [glow_3.1.1_Freebsd_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Freebsd_x86_64.tar.gz.sbom.json) | 109.3 KiB | `other` |
+| [glow_3.1.1_i386.deb](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_i386.deb) | 7.7 MiB | `runtime/deb/i386` |
+| [glow_3.1.1_Linux_arm.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Linux_arm.tar.gz) | 7.7 MiB | `native/linux/arm` |
+| [glow_3.1.1_Linux_arm.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Linux_arm.tar.gz.sbom.json) | 108.2 KiB | `native/linux/arm` |
+| [glow_3.1.1_Linux_arm64.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Linux_arm64.tar.gz) | 7.3 MiB | `native/linux/arm64` |
+| [glow_3.1.1_Linux_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Linux_arm64.tar.gz.sbom.json) | 108.6 KiB | `native/linux/arm64` |
+| [glow_3.1.1_Linux_i386.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Linux_i386.tar.gz) | 7.7 MiB | `native/linux/x86` |
+| [glow_3.1.1_Linux_i386.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Linux_i386.tar.gz.sbom.json) | 108.4 KiB | `native/linux/x86` |
+| [glow_3.1.1_Linux_x86_64.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Linux_x86_64.tar.gz) | 8.0 MiB | `native/linux/x64` |
+| [glow_3.1.1_Linux_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Linux_x86_64.tar.gz.sbom.json) | 108.8 KiB | `native/linux/x64` |
+| [glow_3.1.1_Netbsd_arm.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Netbsd_arm.tar.gz) | 7.6 MiB | `native/linux/arm` |
+| [glow_3.1.1_Netbsd_arm.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Netbsd_arm.tar.gz.sbom.json) | 108.4 KiB | `other` |
+| [glow_3.1.1_Netbsd_arm64.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Netbsd_arm64.tar.gz) | 7.3 MiB | `native/linux/arm64` |
+| [glow_3.1.1_Netbsd_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Netbsd_arm64.tar.gz.sbom.json) | 108.8 KiB | `other` |
+| [glow_3.1.1_Netbsd_i386.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Netbsd_i386.tar.gz) | 7.6 MiB | `native/linux/x86` |
+| [glow_3.1.1_Netbsd_i386.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Netbsd_i386.tar.gz.sbom.json) | 108.6 KiB | `other` |
+| [glow_3.1.1_Netbsd_x86_64.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Netbsd_x86_64.tar.gz) | 8.0 MiB | `native/linux/x64` |
+| [glow_3.1.1_Netbsd_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Netbsd_x86_64.tar.gz.sbom.json) | 109.1 KiB | `other` |
+| [glow_3.1.1_Openbsd_arm.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Openbsd_arm.tar.gz) | 7.7 MiB | `native/linux/arm` |
+| [glow_3.1.1_Openbsd_arm.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Openbsd_arm.tar.gz.sbom.json) | 108.6 KiB | `other` |
+| [glow_3.1.1_Openbsd_arm64.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Openbsd_arm64.tar.gz) | 7.3 MiB | `native/linux/arm64` |
+| [glow_3.1.1_Openbsd_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Openbsd_arm64.tar.gz.sbom.json) | 109.1 KiB | `other` |
+| [glow_3.1.1_Openbsd_i386.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Openbsd_i386.tar.gz) | 7.7 MiB | `native/linux/x86` |
+| [glow_3.1.1_Openbsd_i386.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Openbsd_i386.tar.gz.sbom.json) | 108.8 KiB | `other` |
+| [glow_3.1.1_Openbsd_x86_64.tar.gz](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Openbsd_x86_64.tar.gz) | 8.0 MiB | `native/linux/x64` |
+| [glow_3.1.1_Openbsd_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Openbsd_x86_64.tar.gz.sbom.json) | 109.3 KiB | `other` |
+| [glow_3.1.1_Windows_arm64.zip](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Windows_arm64.zip) | 7.4 MiB | `native/win/arm64` |
+| [glow_3.1.1_Windows_arm64.zip.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Windows_arm64.zip.sbom.json) | 110.3 KiB | `native/win/arm64` |
+| [glow_3.1.1_Windows_i386.zip](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Windows_i386.zip) | 8.0 MiB | `native/win/x64` |
+| [glow_3.1.1_Windows_i386.zip.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Windows_i386.zip.sbom.json) | 110.1 KiB | `native/win/x64` |
+| [glow_3.1.1_Windows_x86_64.zip](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Windows_x86_64.zip) | 8.2 MiB | `native/win/x64` |
+| [glow_3.1.1_Windows_x86_64.zip.sbom.json](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_Windows_x86_64.zip.sbom.json) | 110.5 KiB | `native/win/x64` |
+| [glow_3.1.1_x86.apk](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_x86.apk) | 7.9 MiB | `other` |
+| [glow_3.1.1_x86_64.apk](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_x86_64.apk) | 8.3 MiB | `other` |
 
 ## Improve this data
 
@@ -135,4 +135,4 @@ Install metadata for glow lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:31:01Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:46:16Z._
