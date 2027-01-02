@@ -41,27 +41,27 @@ x install glow
 ## 发布
 
 - **最新版本**: `v3.1.1` (2026-12-29)
-- **最近提交**: 2026-12-29
+- **最近提交**: 2027-01-02
 - **Release 含资产**: 58 个
 
 ## 流行度
 
-- **Star**: 28,571 · **Fork**: 881 · **开放 issue**: 426 · **贡献者**: 58
+- **Star**: 28,577 · **Fork**: 889 · **开放 issue**: 429 · **贡献者**: 58
 
 ## 累计统计
 
-- **发布数**: 26 · **已合并 PR**: 289 · **开放 PR**: 123 · **已关闭 issue**: 239 · **开放 issue**: 187 · **提交数**: 891
+- **发布数**: 26 · **已合并 PR**: 289 · **开放 PR**: 132 · **已关闭 issue**: 239 · **开放 issue**: 190 · **提交数**: 892
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 11 | 29 | 4 | 11 | 12 |
-| last60d | 2026-11-02 | 2 | 12 | 39 | 5 | 15 | 14 |
-| 90d | 2026-10-03 | 2 | 12 | 55 | 6 | 23 | 14 |
-| last180d | 2026-07-05 | 3 | 24 | 75 | 9 | 39 | 24 |
-| 360d | 2026-01-06 | 4 | 26 | 109 | 13 | 67 | 27 |
-| last720d | 2025-01-11 | 6 | 105 | 121 | 34 | 118 | 123 |
+| 30d | 2026-12-03 | 1 | 11 | 38 | 4 | 14 | 13 |
+| last60d | 2026-11-03 | 2 | 12 | 47 | 5 | 18 | 15 |
+| 90d | 2026-10-04 | 2 | 12 | 64 | 6 | 26 | 15 |
+| last180d | 2026-07-06 | 3 | 24 | 83 | 8 | 42 | 25 |
+| 360d | 2026-01-07 | 4 | 26 | 118 | 13 | 70 | 28 |
+| last720d | 2025-01-12 | 6 | 105 | 130 | 34 | 121 | 124 |
 
 ## Release 资产
 
@@ -126,6 +126,24 @@ x install glow
 | [glow_3.1.1_x86.apk](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_x86.apk) | 7.9 MiB | `other` |
 | [glow_3.1.1_x86_64.apk](https://github.com/charmbracelet/glow/releases/download/v3.1.1/glow_3.1.1_x86_64.apk) | 8.3 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/glow) 上共有 **97** 个发行版报告此项目。**29** 个 ✅ 已是最新上游版本，**51** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `3.0.0` | ⚠️ outdated |
+| Debian 14 | `3.0.0` | ⚠️ outdated |
+| Debian 13 | `2.0.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.1.1` | ⚠️ outdated |
+| Arch | `3.1.1` | ✅ latest |
+| Homebrew | `3.1.1` | ✅ latest |
+| Fedora rawhide | `3.0.0` | ⚠️ outdated |
+| Nix unstable | `3.1.0` | ⚠️ outdated |
+| Void | `3.1.1` | ✅ latest |
+| Alpine edge | `3.1.1` | ✅ latest |
+| openSUSE Tumbleweed | `3.1.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 glow 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `glow` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -135,4 +153,4 @@ glow 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:51:23Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T07:11:36Z._
